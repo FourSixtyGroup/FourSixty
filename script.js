@@ -20,10 +20,8 @@
 
   // Colour themes (saved in this browser)
   var themes = [['classic', 'Classic'], ['matrix', 'Matrix'], ['sunset', 'Sunset']];
-  var themeBtn = document.createElement('button');
-  themeBtn.id = 'themeBtn';
-  themeBtn.type = 'button';
-  themeBtn.setAttribute('aria-label', 'Change colour theme');
+  var themeBtn = document.getElementById('themeBtn');
+  var themeLbl = document.getElementById('themeLbl');
   var current = 0;
   try {
     var saved = localStorage.getItem('fs-theme');
@@ -31,7 +29,7 @@
   } catch (e) {}
   function applyTheme() {
     document.documentElement.setAttribute('data-theme', themes[current][0]);
-    themeBtn.textContent = 'Theme: ' + themes[current][1];
+    themeLbl.textContent = 'Theme: ' + themes[current][1];
   }
   themeBtn.addEventListener('click', function () {
     current = (current + 1) % themes.length;
@@ -39,7 +37,6 @@
     try { localStorage.setItem('fs-theme', themes[current][0]); } catch (e) {}
   });
   applyTheme();
-  body.appendChild(themeBtn);
 
   // Liquid interface: drifting blobs, glass highlights, ripples, gooey cursor droplets
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -51,7 +48,7 @@
   liquid.innerHTML = '<i></i><i></i><i></i>';
   body.insertBefore(liquid, body.firstChild);
 
-  var glassSel = 'header, .grid article, .grid .card, .pkg, details, .steps li, .btn.ghost, #themeBtn';
+  var glassSel = 'header, .grid article, .grid .card, .pkg, details, .steps li, .btn.ghost, #themeBtn, #menuBtn, nav a:not(.btn)';
   document.addEventListener('pointermove', function (e) {
     var el = e.target.closest ? e.target.closest(glassSel) : null;
     if (!el) return;
