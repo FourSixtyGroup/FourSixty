@@ -1,67 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home | FourSixty Group</title>
-<meta name="description" content="FourSixty Group builds websites and online stores for businesses and entrepreneurs.">
-<link rel="icon" href="logo.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>THOMVALE TECHNOLOGIES | Engineering Digital Excellence</title>
+<meta name="description" content="THOMVALE TECHNOLOGIES is a South African technology company building websites, e-commerce stores and digital solutions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="locked">
-<!-- Opening screen -->
-<section id="intro">
-  <svg class="circuit" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path d="M0 140 H180 L240 200 H420 L470 150 H800"/>
-    <path d="M0 460 H260 L320 400 H540 L600 460 H800"/>
-    <path d="M120 0 V90 L170 140"/>
-    <path d="M680 600 V520 L620 460"/>
-    <circle cx="470" cy="150" r="6"/><circle cx="320" cy="400" r="6"/><circle cx="600" cy="460" r="6"/>
-  </svg>
-  <img src="logo.png" alt="FourSixty Group" class="intro-logo">
-  <p class="intro-welcome">Welcome</p>
-  <p class="intro-quote">&ldquo;Build it sharp. Build it fast. Build it to be remembered.&rdquo;<cite>FourSixty Group</cite></p>
-
-</section>
-<div id="progress"></div>
-<header id="top">
-  <a href="index.html" class="brand"><span class="mark" aria-hidden="true"></span><span>FourSixty Group</span></a>
-  <button id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
-  <nav id="nav"><a href="index.html" class="on">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="features.html">Features</a><a href="process.html">Process</a><a href="packages.html">Packages</a><a href="faq.html">FAQ</a><a href="contact.html" class="btn small">Start a project</a></nav>
+<body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home" aria-label="THOMVALE TECHNOLOGIES home"><img class="logo" src="assets/logo.webp" alt="THOMVALE TECHNOLOGIES" width="116" height="52"></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<ul class="links" id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why Us</a></li><li><a href="#contact">Contact</a></li>
+<li><a class="btn solid" href="#contact">Start a Project</a></li>
+</ul>
+</div>
 </header>
+
 <main>
-<section id="home" class="hero">
-    <svg class="circuit" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path d="M0 520 H200 L260 460 H520 L580 520 H800"/>
-      <path d="M800 90 H600 L540 150 H300 L240 90 H0"/>
-      <circle cx="260" cy="460" r="6"/><circle cx="540" cy="150" r="6"/>
-    </svg>
-    <h1>We build websites<br>your clients remember.</h1>
-    <p class="tagline">360&deg; Vision. Limitless Possibilities.</p>
-    <p class="lead">FourSixty Group designs and develops fast, clean, mobile-first websites and online stores for businesses that want to look sharp and get found.</p>
-    <div class="row">
-      <a href="contact.html" class="btn">Start a project</a>
-      <a href="packages.html" class="btn ghost">See packages</a>
-    </div>
-  </section>
-  <section class="wrap alt"><h2>Explore</h2><div class="grid three">
-    <a class="card" href="about.html"><h3>About</h3><p>Our story, mission, vision and values.</p></a>
-    <a class="card" href="services.html"><h3>Services</h3><p>Digital solutions and e-commerce growth.</p></a>
-    <a class="card" href="packages.html"><h3>Packages</h3><p>Pick the size that fits your project.</p></a>
-    <a class="card" href="process.html"><h3>Process</h3><p>See how a project runs, start to launch.</p></a>
-  </div></section><section  class="contact">
-    <h2>Ready to build?</h2>
-    <p class="lead">Message us on Instagram and tell us about your project.</p>
-    <a class="btn" href="https://www.instagram.com/foursixty_group?stkn=OHh6cGZsOG16aTJj" target="_blank" rel="noopener">Message @foursixty_group</a>
-  </section>
+<section class="hero page" id="p-home" data-page="home">
+<div class="orbit" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="ring"></span><span class="ring r2"></span></div>
+<div class="wrap">
+<h1>Engineering Digital Excellence.</h1>
+<p>Building powerful digital experiences through innovative technology, intelligent design and reliable solutions.</p>
+<div class="cta"><a class="btn solid" href="#services">Explore Our Services</a><a class="btn ghost" href="#contact">Start a Project</a></div>
+</div>
+</section>
+
+<section data-page="home"><div class="wrap"><div class="grid">
+<a class="card" href="#services"><h3>Services</h3><p>Websites, online stores, hosting and ongoing support.</p><span class="more">Explore Services</span></a>
+<a class="card" href="#why"><h3>Why Choose Us</h3><p>Quality, reliability and support that lasts.</p><span class="more">Find Out Why</span></a>
+</div></div></section>
+
+<section id="p-about" data-page="about" class="band page" hidden>
+<div class="wrap about">
+<div>
+<h2>A modern technology company, built for long-term partnerships.</h2>
+<p class="lead">THOMVALE TECHNOLOGIES helps businesses <b>establish, strengthen and grow</b> their digital presence. We combine careful engineering with clean design, so every website and platform we deliver is fast, dependable and ready to scale. We stay with our clients after launch, because good technology keeps evolving.</p>
+</div>
+<div class="stats">
+<div><b>Innovation</b><span>Current tools and techniques, chosen for the job.</span></div>
+<div><b>Quality</b><span>Precise build, tested on every device.</span></div>
+<div><b>Reliability</b><span>Hosting, support and maintenance that last.</span></div>
+</div>
+</div>
+</section>
+
+<section id="p-services" data-page="services" class="page" hidden>
+<div class="wrap">
+<h2>Services</h2>
+<p class="lead">Everything you need to launch, run and grow online.</p>
+<div class="grid" id="serviceGrid"></div>
+</div>
+</section>
+
+<section id="p-why" data-page="why" class="why page" hidden>
+<div class="wrap">
+<h2>Why choose us?</h2>
+<div class="grid">
+<div class="item"><h3>Professional quality</h3><p>Clean code and careful design, checked before anything goes live.</p></div>
+<div class="item"><h3>Modern technology</h3><p>Fast, secure and standards-based builds that work in every major browser.</p></div>
+<div class="item"><h3>Responsive design</h3><p>Sites that look right on phones, tablets, laptops and large monitors.</p></div>
+<div class="item"><h3>Reliable support</h3><p>Real people you can contact for updates, fixes and advice.</p></div>
+<div class="item"><h3>Scalable solutions</h3><p>A foundation that grows with your products, traffic and team.</p></div>
+<div class="item"><h3>Customer-focused service</h3><p>We start with your goals, then pick the technology to match.</p></div>
+</div>
+</div>
+</section>
+
+<section id="p-contact" data-page="contact" class="band page" hidden>
+<div class="wrap contact">
+<h2>Let's Build Something Exceptional.</h2>
+<p style="text-align:center"><a class="btn solid" href="https://www.instagram.com/foursixty_group?stkn=OHh6cGZsOG16aTJj" target="_blank" rel="noopener noreferrer">Message us on Instagram</a></p>
+</div>
+</section>
 </main>
+
 <footer>
-  <span>&copy; <span id="yr"></span> FourSixty Group</span>
-  <a href="index.html">Home</a>
+<div class="wrap">
+<div class="fgrid">
+<div>
+<a class="brand" href="#home" aria-label="THOMVALE TECHNOLOGIES home"><img class="logo flogo" src="assets/logo.webp" alt="THOMVALE TECHNOLOGIES" width="200" height="90" loading="lazy"></a>
+<p>A South African technology company building websites, online stores and digital solutions.</p>
+</div>
+<div><h4>Navigate</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="#services">Website Development</a></li><li><a href="#services">E-Commerce</a></li><li><a href="#services">Hosting</a></li><li><a href="#services">Maintenance</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="https://www.instagram.com/foursixty_group?stkn=OHh6cGZsOG16aTJj" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li><li><a href="#" aria-label="LinkedIn">LinkedIn</a></li></ul></div>
+</div>
+<div class="copy">&copy; <span id="yr">2026</span> THOMVALE TECHNOLOGIES. All rights reserved.</div>
+</div>
 </footer>
-<script src="script.js"></script>
+
+<script src="script.js" defer></script>
 </body>
 </html>
