@@ -107,5 +107,5 @@ footer a:hover{color:var(--white)}
 footer p{color:var(--steel);font-size:.95rem;max-width:34ch;margin-top:1rem}
 .copy{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--steel);font-size:.88rem}
 @media(max-width:480px){section{padding:4rem 0}}
-[hidden]{display:none!important}.page:not(.hero){padding-top:9rem;min-height:75svh}.links a[aria-current=page]:not(.btn){color:var(--white)}
+[hidden]{display:none!important}.teaser{display:flex;flex-wrap:wrap;justify-content:center;margin-top:0}.teaser .card{flex:0 1 min(100%,420px);text-align:center;align-items:center}.teaser .more{align-self:center}#p-services h2,#p-why h2{text-align:center}#p-services h2::after,#p-why h2::after{content:"";display:block;width:64px;height:2px;background:var(--metal);margin:1.2rem auto 0}#p-services .lead,#p-why .lead{margin-inline:auto;text-align:center}#serviceGrid{display:flex;flex-wrap:wrap;justify-content:center}#serviceGrid .card{flex:0 1 min(100%,340px)}.page:not(.hero){padding-top:9rem;min-height:75svh}.links a[aria-current=page]:not(.btn){color:var(--white)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
